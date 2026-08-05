@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>鹿耘河套 | 北京科技大学社会实践团成果展示</title>
+  <meta name="description" content="北京科技大学鹿耘河套社会实践团赴内蒙古巴彦淖尔开展乡村振兴实践：记录四义堂村田野、访谈、产业、村史与乌梁素海生态观察。">
+  <!-- Bootstrap 5 -->
+  <link href="assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <!-- 自定义样式 -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Font Awesome 图标库 -->
+  <link rel="stylesheet" href="assets/vendor/offline-icons.css">
+</head>
+<body>
+
+<!-- ============================================================
+     导航栏
+     ============================================================ -->
+<nav class="navbar navbar-expand-lg header-nav fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="assets/images/logo.webp" alt="鹿耘河套 Logo">
+      <span>鹿耘河套</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="导航菜单">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <!-- 桌面端导航 -->
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto gap-1">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html"><i class="fas fa-home me-1"></i>首页</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="fieldwork.html"><i class="fas fa-camera-retro me-1"></i>田野足迹</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            <i class="fas fa-microphone me-1"></i>访谈记录
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="interview.html#interview-villager">👥 村民集体访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-wang">👤 王书记访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-ding">👤 丁书记访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-woman">👩 妇女干部访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-coop">🌶️ 辣椒合作社访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-five">❤️ 五保户访谈</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            <i class="fas fa-leaf me-1"></i>实地调研
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="survey.html#family">🏠 入户经济调查</a></li>
+            <li><a class="dropdown-item" href="survey.html#orchard">🍎 果园产业参观</a></li>
+            <li><a class="dropdown-item" href="survey.html#pepper">🌶️ 辣椒基地考察</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            <i class="fas fa-landmark me-1"></i>场馆参观
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="visit.html#village-hall">🏛️ 村史馆纪实</a></li>
+            <li><a class="dropdown-item" href="visit.html#rural-hall">🌾 乡村振兴主题馆</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="lake.html"><i class="fas fa-water me-1"></i>乌梁素海</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#team"><i class="fas fa-users me-1"></i>我们的团队</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 移动端侧边导航 -->
+<div class="offcanvas offcanvas-start text-bg-primary" id="mobileMenu" tabindex="-1">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title fw-bold"><i class="fas fa-map-signs me-2"></i>导航菜单</h5>
+    <button class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="nav flex-column">
+      <li class="nav-item">
+        <a class="nav-link text-white active" href="index.html"><i class="fas fa-home me-2"></i>首页</a>
+      </li>
+      <li class="nav-item mt-2">
+        <a class="nav-link text-white" href="fieldwork.html"><i class="fas fa-camera-retro me-2"></i>田野足迹</a>
+      </li>
+      <li class="nav-item mt-2">
+        <a class="nav-link text-white dropdown-toggle" data-bs-toggle="collapse" href="#mobile-interview">
+          <i class="fas fa-microphone me-2"></i>访谈记录
+        </a>
+        <div class="collapse ps-4 mt-1" id="mobile-interview">
+          <a class="nav-link text-white py-1" href="interview.html#interview-villager">👥 村民集体访谈</a>
+          <a class="nav-link text-white py-1" href="interview.html#interview-wang">👤 王书记访谈</a>
+          <a class="nav-link text-white py-1" href="interview.html#interview-ding">👤 丁书记访谈</a>
+          <a class="nav-link text-white py-1" href="interview.html#interview-woman">👩 妇女干部访谈</a>
+          <a class="nav-link text-white py-1" href="interview.html#interview-coop">🌶️ 辣椒合作社访谈</a>
+          <a class="nav-link text-white py-1" href="interview.html#interview-five">❤️ 五保户访谈</a>
+        </div>
+      </li>
+      <li class="nav-item mt-2">
+        <a class="nav-link text-white dropdown-toggle" data-bs-toggle="collapse" href="#mobile-survey">
+          <i class="fas fa-leaf me-2"></i>实地调研
+        </a>
+        <div class="collapse ps-4 mt-1" id="mobile-survey">
+          <a class="nav-link text-white py-1" href="survey.html#family">🏠 入户经济调查</a>
+          <a class="nav-link text-white py-1" href="survey.html#orchard">🍎 果园产业参观</a>
+          <a class="nav-link text-white py-1" href="survey.html#pepper">🌶️ 辣椒基地考察</a>
+        </div>
+      </li>
+      <li class="nav-item mt-2">
+        <a class="nav-link text-white dropdown-toggle" data-bs-toggle="collapse" href="#mobile-visit">
+          <i class="fas fa-landmark me-2"></i>场馆参观
+        </a>
+        <div class="collapse ps-4 mt-1" id="mobile-visit">
+          <a class="nav-link text-white py-1" href="visit.html#village-hall">🏛️ 村史馆纪实</a>
+          <a class="nav-link text-white py-1" href="visit.html#rural-hall">🌾 乡村振兴主题馆</a>
+        </div>
+      </li>
+      <li class="nav-item mt-2">
+        <a class="nav-link text-white" href="lake.html"><i class="fas fa-water me-2"></i>乌梁素海</a>
+      </li>
+      <li class="nav-item mt-2">
+        <a class="nav-link text-white" href="#team"><i class="fas fa-users me-2"></i>我们的团队</a>
+      </li>
+    </ul>
+    <hr class="mt-4" style="border-color: rgba(255,255,255,0.2);">
+    <div class="mt-3 px-2">
+      <p class="text-white-50 small mb-2">关注我们</p>
+      <div class="d-flex gap-2">
+        <a href="#" class="btn btn-sm btn-outline-light rounded-circle" style="width:38px;height:38px;" title="抖音"><i class="fab fa-tiktok"></i></a>
+        <a href="#" class="btn btn-sm btn-outline-light rounded-circle" style="width:38px;height:38px;" title="B站"><i class="fab fa-bilibili"></i></a>
+        <a href="#" class="btn btn-sm btn-outline-light rounded-circle" style="width:38px;height:38px;" title="微信"><i class="fab fa-weixin"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     Hero 英雄区域
+     ============================================================ -->
+<section class="hero-section">
+  <div class="hero-float-icon">☀</div>
+  <div class="hero-float-icon">🌾</div>
+  <div class="hero-float-icon">⛰</div>
+  <div class="container text-center">
+    <div class="hero-badge">🌿 2026 乡村振兴暑期社会实践</div>
+    <h1>
+      鹿耘河套<br>
+      <span class="highlight">青春赋能乡村振兴</span>
+    </h1>
+    <p class="hero-desc mx-auto">
+      北京科技大学鹿贝柯社会实践团赴内蒙古巴彦淖尔乌拉特中旗德岭山镇四义堂村，
+      深入基层访谈、实地产业调研、乡村场馆参观，并把观察延伸至乌梁素海，
+      用青春脚步连接河套乡村与黄河湿地。
+    </p>
+    <div class="d-flex justify-content-center gap-3 flex-wrap">
+      <a href="#practice-overview" class="btn btn-primary-custom">
+        <i class="fas fa-arrow-down"></i> 了解我们的实践
+      </a>
+      <a href="#team" class="btn btn-outline-custom" style="border-color:#fff;color:#fff;">
+        <i class="fas fa-users"></i> 认识团队
+      </a>
+    </div>
+
+    <!-- 核心数据速览 -->
+    <div class="hero-stats justify-content-center mt-4 pt-2">
+      <div class="hero-stat-item">
+        <span class="number count-up" data-target="6">0</span>
+        <span class="label">访谈主题</span>
+      </div>
+      <div class="hero-stat-item">
+        <span class="number"><span class="count-up" data-target="300">0</span>+</span>
+        <span class="label">原始影像</span>
+      </div>
+      <div class="hero-stat-item">
+        <span class="number count-up" data-target="5">0</span>
+        <span class="label">实践篇章</span>
+      </div>
+      <div class="hero-stat-item">
+        <span class="number count-up" data-target="2">0</span>
+        <span class="label">实践坐标</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     数据看板
+     ============================================================ -->
+<section class="container" id="practice-overview">
+  <div class="data-dashboard">
+    <div class="row g-3">
+      <div class="col-lg-3 col-md-6 stagger-item">
+        <div class="data-card">
+          <span class="data-icon">👥</span>
+          <div class="data-number"><span class="count-up" data-target="6">0</span></div>
+          <div class="data-label">访谈场次</div>
+          <small class="text-muted">覆盖村民、干部、合作社等</small>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 stagger-item">
+        <div class="data-card">
+          <span class="data-icon">📸</span>
+          <div class="data-number"><span class="count-up" data-target="300">0</span><span class="data-unit">+</span></div>
+          <div class="data-label">原始影像</div>
+          <small class="text-muted">按行程与主题分类整理</small>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 stagger-item">
+        <div class="data-card">
+          <span class="data-icon">🌶️</span>
+          <div class="data-number"><span class="count-up" data-target="6">0</span></div>
+          <div class="data-label">田野场景</div>
+          <small class="text-muted">作物、采收、装运与复盘</small>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 stagger-item">
+        <div class="data-card">
+          <span class="data-icon">🧭</span>
+          <div class="data-number"><span class="count-up" data-target="2">0</span></div>
+          <div class="data-label">实践坐标</div>
+          <small class="text-muted">四义堂村 + 乌梁素海</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     实践路线导航
+     ============================================================ -->
+<section class="content-section">
+  <div class="container">
+    <h2 class="section-title text-center">实践纪实</h2>
+    <div class="section-divider"></div>
+    <p class="section-subtitle text-center">从四义堂村走向乌梁素海，在生产、生活与生态之间继续观察</p>
+
+    <div class="inner-mongolia-divider">✦ 🌾 ✦ 🌿 ✦ ☀ ✦</div>
+
+    <!-- 四大板块入口 -->
+    <div class="row g-4 mt-2">
+      <!-- 田野足迹 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card-custom h-100 fade-in-left">
+          <div style="height:220px;overflow:hidden;position:relative;">
+            <img src="assets/images/fieldwork/sunflower_1.webp" alt="田野足迹" class="card-img-top" style="height:100%;border-radius:var(--card-radius) var(--card-radius) 0 0;">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(212,164,88,0.85);color:#fff;padding:4px 14px;border-radius:20px;font-size:0.8rem;backdrop-filter:blur(4px);">
+              <i class="fas fa-camera-retro me-1"></i> 36 张精选
+            </div>
+          </div>
+          <div class="card-body" style="padding:1.5rem;">
+            <div style="display:inline-block;background:var(--gold-light);color:#b8860b;padding:2px 12px;border-radius:20px;font-size:0.8rem;font-weight:500;margin-bottom:0.8rem;">
+              <i class="fas fa-sun"></i> 田野纪实
+            </div>
+            <h5 style="font-weight:700;font-family:var(--font-heading);">田野足迹光影</h5>
+            <p class="text-secondary" style="font-size:0.9rem;">从葵花地到西瓜田，用镜头记录河套平原田间地头最真实的丰收与振兴图景。</p>
+            <a href="fieldwork.html" class="btn btn-outline-custom btn-sm mt-2">
+              查看图集 <i class="fas fa-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 访谈记录 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card-custom h-100 fade-in-left">
+          <div style="height:220px;overflow:hidden;position:relative;">
+            <img src="assets/images/interview/采访王书记 (1).webp" alt="基层访谈" class="card-img-top" style="height:100%;border-radius:var(--card-radius) var(--card-radius) 0 0;">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(0,71,171,0.85);color:#fff;padding:4px 14px;border-radius:20px;font-size:0.8rem;backdrop-filter:blur(4px);">
+              <i class="fas fa-microphone me-1"></i> 6 场访谈
+            </div>
+          </div>
+          <div class="card-body" style="padding:1.5rem;">
+            <div style="display:inline-block;background:var(--primary-light);color:var(--primary);padding:2px 12px;border-radius:20px;font-size:0.8rem;font-weight:500;margin-bottom:0.8rem;">
+              <i class="fas fa-users"></i> 基层访谈
+            </div>
+            <h5 style="font-weight:700;font-family:var(--font-heading);">基层访谈纪实</h5>
+            <p class="text-secondary" style="font-size:0.9rem;">对话村支书、妇女干部、合作社带头人、五保户等6类群体，全方位了解四义堂村发展现状。</p>
+            <a href="interview.html" class="btn btn-outline-custom btn-sm mt-2">
+              查看详情 <i class="fas fa-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 实地调研 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card-custom h-100 fade-in">
+          <div style="height:220px;overflow:hidden;position:relative;">
+            <img src="assets/images/survey/辣椒地考察 (1).webp" alt="实地调研" class="card-img-top" style="height:100%;border-radius:var(--card-radius) var(--card-radius) 0 0;">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(46,139,87,0.85);color:#fff;padding:4px 14px;border-radius:20px;font-size:0.8rem;backdrop-filter:blur(4px);">
+              <i class="fas fa-leaf me-1"></i> 3 项调研
+            </div>
+          </div>
+          <div class="card-body" style="padding:1.5rem;">
+            <div style="display:inline-block;background:var(--green-light);color:var(--green);padding:2px 12px;border-radius:20px;font-size:0.8rem;font-weight:500;margin-bottom:0.8rem;">
+              <i class="fas fa-seedling"></i> 产业调研
+            </div>
+            <h5 style="font-weight:700;font-family:var(--font-heading);">实地产业调研</h5>
+            <p class="text-secondary" style="font-size:0.9rem;">入户调查农户经济状况，走进果园与辣椒基地，记录四义堂村特色产业发展实况。</p>
+            <a href="survey.html" class="btn btn-outline-custom btn-sm mt-2">
+              查看详情 <i class="fas fa-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 场馆参观 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card-custom h-100 fade-in-right">
+          <div style="height:220px;overflow:hidden;position:relative;">
+            <img src="assets/images/visit/村史馆介绍 (1).webp" alt="场馆参观" class="card-img-top" style="height:100%;border-radius:var(--card-radius) var(--card-radius) 0 0;">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(212,164,88,0.85);color:#fff;padding:4px 14px;border-radius:20px;font-size:0.8rem;backdrop-filter:blur(4px);">
+              <i class="fas fa-landmark me-1"></i> 2 个场馆
+            </div>
+          </div>
+          <div class="card-body" style="padding:1.5rem;">
+            <div style="display:inline-block;background:var(--gold-light);color:#b8860b;padding:2px 12px;border-radius:20px;font-size:0.8rem;font-weight:500;margin-bottom:0.8rem;">
+              <i class="fas fa-history"></i> 文化参观
+            </div>
+            <h5 style="font-weight:700;font-family:var(--font-heading);">乡村场馆参观</h5>
+            <p class="text-secondary" style="font-size:0.9rem;">参观村史馆与乡村振兴主题馆，梳理村落发展沿革，学习乡村振兴政策落地成果。</p>
+            <a href="visit.html" class="btn btn-outline-custom btn-sm mt-2">
+              查看详情 <i class="fas fa-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lake-feature-card mt-4 fade-in">
+      <div class="lake-feature-media">
+        <img src="assets/images/update/lake-water.webp" alt="乌梁素海开阔水面与远处小船" loading="lazy" decoding="async">
+      </div>
+      <div class="lake-feature-copy">
+        <span class="update-label is-gold"><i class="fas fa-water"></i> 新增生态行程</span>
+        <h3>乌梁素海生态观察</h3>
+        <p>实践队从乡村田野继续走向湖泊湿地，在水面、芦苇、候鸟和生态展陈之间，理解河套生产生活背后的流域关系。</p>
+        <a href="lake.html" class="btn btn-light mt-3">进入专题 <i class="fas fa-arrow-right ms-1"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     近期行程更新
+     ============================================================ -->
+<section class="content-section journey-update">
+  <div class="container position-relative">
+    <h2 class="section-title text-center">近期行程更新</h2>
+    <div class="section-divider"></div>
+    <p class="section-subtitle text-center">从新增分类影像中，补充调研推进过程与生态观察</p>
+    <div class="row g-4 mt-3">
+      <div class="col-lg-4">
+        <article class="update-card fade-in-left">
+          <img src="assets/images/update/meeting-briefing.webp" alt="队员在德岭山镇会议室进行中期汇报" loading="lazy" decoding="async">
+          <div class="update-card-body"><span class="update-label"><i class="fas fa-clipboard-check"></i> 中期复盘</span><h3>让现场问题回到讨论桌</h3><p>队员围绕前期访谈与田野观察汇总线索，区分已确认信息与仍需补充核实的内容，调整后续调研重点。</p></div>
+        </article>
+      </div>
+      <div class="col-lg-4">
+        <article class="update-card fade-in">
+          <img src="assets/images/update/cooperative-interview.webp" alt="队员采访辣椒生产合作社负责人" loading="lazy" decoding="async">
+          <div class="update-card-body"><span class="update-label is-green"><i class="fas fa-seedling"></i> 产业追访</span><h3>从辣椒产品追问完整链条</h3><p>合作社展架、产品包装和面对面交流，让种植、收购、加工与销售之间的联系变得更加具体。</p></div>
+        </article>
+      </div>
+      <div class="col-lg-4">
+        <article class="update-card fade-in-right">
+          <img src="assets/images/update/lake-birds.webp" alt="鸟群飞过乌梁素海水面" loading="lazy" decoding="async">
+          <div class="update-card-body"><span class="update-label is-gold"><i class="fas fa-feather-alt"></i> 湿地观察</span><h3>把乡村放回流域尺度</h3><p>飞鸟、水体与芦苇提醒我们，理解河套乡村不能只看一块田，也要看水资源与湿地生态怎样彼此连接。</p></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     实践成果（预留模块）
+     ============================================================ -->
+<section class="content-section" style="background:var(--bg-card);">
+  <div class="container">
+    <h2 class="section-title text-center">实践成果</h2>
+    <div class="section-divider"></div>
+    <p class="section-subtitle text-center">我们的调研数据、报告与影像成果</p>
+
+    <div class="row g-4 mt-3">
+      <!-- 调研报告预留 -->
+      <div class="col-md-4">
+        <div class="placeholder-module h-100">
+          <div class="placeholder-icon">📄</div>
+          <h4>调研报告</h4>
+          <p>完整社会实践调研报告<br>（待后续添加）</p>
+          <small class="text-muted">📎 支持 PDF 格式</small>
+        </div>
+      </div>
+      <!-- 数据成果预留 -->
+      <div class="col-md-4">
+        <div class="placeholder-module h-100">
+          <div class="placeholder-icon">📊</div>
+          <h4>调研数据</h4>
+          <p>问卷统计、经济数据可视化<br>（待后续添加）</p>
+          <small class="text-muted">📎 支持图表展示</small>
+        </div>
+      </div>
+      <!-- 短视频预留 -->
+      <div class="col-md-4">
+        <div class="placeholder-module h-100">
+          <div class="placeholder-icon">🎬</div>
+          <h4>实践视频</h4>
+          <p>实践纪实短视频 / 纪录片<br>（待后续添加）</p>
+          <small class="text-muted">📎 支持视频嵌入</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- 相关推文链接 -->
+    <div class="mt-5">
+      <h5 class="text-center mb-4" style="font-weight:600;">
+        <i class="fas fa-newspaper me-2" style="color:var(--primary);"></i>
+        相关推文报道
+      </h5>
+      <div class="row g-3 justify-content-center">
+        <div class="col-lg-8">
+          <a href="https://mp.weixin.qq.com/s/yVlPKqsxOBoHQCXzqeCylg" target="_blank" class="article-link-card mb-3">
+            <span class="article-icon">📱</span>
+            <div class="article-info">
+              <div class="article-title">鹿耘河套实践团 · 推文一</div>
+              <div class="article-source">微信公众号 · 鹿贝柯</div>
+            </div>
+            <span class="article-arrow"><i class="fas fa-external-link-alt"></i></span>
+          </a>
+          <a href="https://mp.weixin.qq.com/s/dcDT4kMrWqY1aaq9wGIOsA" target="_blank" class="article-link-card mb-3">
+            <span class="article-icon">📱</span>
+            <div class="article-info">
+              <div class="article-title">鹿耘河套实践团 · 推文二</div>
+              <div class="article-source">微信公众号 · 鹿贝柯</div>
+            </div>
+            <span class="article-arrow"><i class="fas fa-external-link-alt"></i></span>
+          </a>
+          <a href="http://mp.weixin.qq.com/s?__biz=MzY5MzM3MTAzMQ==&mid=2247483687&idx=1&sn=ad22b5bb2a21fcae48beb812b97e1e26&chksm=f5a609c52fcc322118e9f772ec0bbc9f1dabd8a9494b6ff34338abbcdf068e7385932a38a6a9#rd" target="_blank" class="article-link-card">
+            <span class="article-icon">📱</span>
+            <div class="article-info">
+              <div class="article-title">鹿耘河套实践团 · 推文三</div>
+              <div class="article-source">微信公众号 · 鹿贝柯</div>
+            </div>
+            <span class="article-arrow"><i class="fas fa-external-link-alt"></i></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     实践地点地图
+     ============================================================ -->
+<section class="content-section">
+  <div class="container">
+    <h2 class="section-title text-center">实践地点</h2>
+    <div class="section-divider"></div>
+    <p class="section-subtitle text-center">内蒙古巴彦淖尔市乌拉特中旗德岭山镇四义堂村</p>
+
+    <div class="map-container fade-in">
+      <div class="offline-location-card" role="img" aria-label="实践地点信息：四义堂村与乌梁素海">
+        <div class="location-line" aria-hidden="true"></div>
+        <div class="location-point is-village">
+          <span>01</span>
+          <div><strong>四义堂村</strong><small>乌拉特中旗 · 德岭山镇</small></div>
+        </div>
+        <div class="location-point is-lake">
+          <span>02</span>
+          <div><strong>乌梁素海</strong><small>乌拉特前旗 · 湖泊湿地</small></div>
+        </div>
+        <div class="location-caption"><i class="fas fa-compass me-2"></i>从乡村田野走向黄河流域生态现场</div>
+      </div>
+    </div>
+    <p class="text-center text-muted mt-2" style="font-size:0.85rem;">
+      <i class="fas fa-map-pin" style="color:var(--primary);"></i>
+      内蒙古自治区巴彦淖尔市乌拉特中旗德岭山镇四义堂村
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     团队成员
+     ============================================================ -->
+<section class="content-section" id="team" style="background:var(--bg-card);">
+  <div class="container">
+    <h2 class="section-title text-center">我们的团队</h2>
+    <div class="section-divider"></div>
+    <p class="section-subtitle text-center">北京科技大学鹿贝柯社会实践团 · 鹿耘河套小分队</p>
+
+    <div class="row g-4 team-grid mt-2 justify-content-center">
+      <!-- 团队成员 1 - 队长 -->
+      <div class="col-lg-3 col-md-4 col-6 stagger-item">
+        <div class="team-card">
+          <div style="width:120px;height:120px;border-radius:50%;margin:2rem auto 1rem;background:var(--primary-light);display:flex;align-items:center;justify-content:center;font-size:2.5rem;color:var(--primary);border:4px solid var(--primary-light);">
+            <i class="fas fa-user-graduate"></i>
+          </div>
+          <div class="team-name">（待填写）</div>
+          <div class="team-role">队长</div>
+          <div class="team-desc">统筹实践全程</div>
+        </div>
+      </div>
+      <!-- 团队成员 2 -->
+      <div class="col-lg-3 col-md-4 col-6 stagger-item">
+        <div class="team-card">
+          <div style="width:120px;height:120px;border-radius:50%;margin:2rem auto 1rem;background:var(--green-light);display:flex;align-items:center;justify-content:center;font-size:2.5rem;color:var(--green);border:4px solid var(--green-light);">
+            <i class="fas fa-camera"></i>
+          </div>
+          <div class="team-name">（待填写）</div>
+          <div class="team-role">摄影记录</div>
+          <div class="team-desc">影像拍摄与后期</div>
+        </div>
+      </div>
+      <!-- 团队成员 3 -->
+      <div class="col-lg-3 col-md-4 col-6 stagger-item">
+        <div class="team-card">
+          <div style="width:120px;height:120px;border-radius:50%;margin:2rem auto 1rem;background:var(--gold-light);display:flex;align-items:center;justify-content:center;font-size:2.5rem;color:#b8860b;border:4px solid var(--gold-light);">
+            <i class="fas fa-pen-fancy"></i>
+          </div>
+          <div class="team-name">（待填写）</div>
+          <div class="team-role">文案撰写</div>
+          <div class="team-desc">访谈整理与报告撰写</div>
+        </div>
+      </div>
+      <!-- 团队成员 4 -->
+      <div class="col-lg-3 col-md-4 col-6 stagger-item">
+        <div class="team-card">
+          <div style="width:120px;height:120px;border-radius:50%;margin:2rem auto 1rem;background:var(--orange-light);display:flex;align-items:center;justify-content:center;font-size:2.5rem;color:var(--orange);border:4px solid var(--orange-light);">
+            <i class="fas fa-code"></i>
+          </div>
+          <div class="team-name">（待填写）</div>
+          <div class="team-role">网页设计</div>
+          <div class="team-desc">网站开发与维护</div>
+        </div>
+      </div>
+      <!-- 团队成员 5 -->
+      <div class="col-lg-3 col-md-4 col-6 stagger-item">
+        <div class="team-card">
+          <div style="width:120px;height:120px;border-radius:50%;margin:2rem auto 1rem;background:var(--primary-light);display:flex;align-items:center;justify-content:center;font-size:2.5rem;color:var(--primary);border:4px solid var(--primary-light);">
+            <i class="fas fa-chart-bar"></i>
+          </div>
+          <div class="team-name">（待填写）</div>
+          <div class="team-role">数据分析</div>
+          <div class="team-desc">调研数据整理与分析</div>
+        </div>
+      </div>
+      <!-- 团队成员 6 -->
+      <div class="col-lg-3 col-md-4 col-6 stagger-item">
+        <div class="team-card">
+          <div style="width:120px;height:120px;border-radius:50%;margin:2rem auto 1rem;background:var(--green-light);display:flex;align-items:center;justify-content:center;font-size:2.5rem;color:var(--green);border:4px solid var(--green-light);">
+            <i class="fas fa-video"></i>
+          </div>
+          <div class="team-name">（待填写）</div>
+          <div class="team-role">视频剪辑</div>
+          <div class="team-desc">短视频与纪录片制作</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 注：请根据微信公众号内容替换姓名和照片 -->
+    <p class="text-center text-muted mt-3" style="font-size:0.85rem;">
+      <i class="fas fa-edit me-1"></i>
+      团队成员信息更新中 — 请根据公众号文章内容替换姓名、角色与照片
+    </p>
+  </div>
+</section>
+
+<!-- ============================================================
+     关注我们 · 二维码区域
+     ============================================================ -->
+<section class="content-section">
+  <div class="container">
+    <div class="qr-section">
+      <h3 class="text-center mb-4" style="font-weight:700;font-family:var(--font-heading);">
+        <i class="fas fa-qrcode me-2" style="color:var(--primary);"></i>
+        关注我们
+      </h3>
+      <div class="section-divider mb-4"></div>
+      <p class="text-center text-secondary mb-4">扫码关注实践团动态，获取最新实践成果</p>
+
+      <div class="row g-4 justify-content-center">
+        <!-- 抖音 -->
+        <div class="col-lg-3 col-md-4 col-6 stagger-item">
+          <div class="qr-item">
+            <img src="assets/images/qrcode/douyin.webp" alt="抖音二维码" class="qr-img">
+            <div class="qr-label"><i class="fab fa-tiktok me-1" style="color:#000;"></i> 抖音</div>
+            <div class="qr-desc">扫码观看实践短视频</div>
+          </div>
+        </div>
+        <!-- B站 -->
+        <div class="col-lg-3 col-md-4 col-6 stagger-item">
+          <div class="qr-item">
+            <img src="assets/images/qrcode/bilibili.webp" alt="B站二维码" class="qr-img">
+            <div class="qr-label"><i class="fab fa-bilibili me-1" style="color:#FB7299;"></i> B站</div>
+            <div class="qr-desc">扫码观看完整纪录片</div>
+          </div>
+        </div>
+        <!-- 微信公众号 -->
+        <div class="col-lg-3 col-md-4 col-6 stagger-item">
+          <div class="qr-item">
+            <img src="assets/images/qrcode/wechat.webp" alt="微信公众号二维码" class="qr-img">
+            <div class="qr-label"><i class="fab fa-weixin me-1" style="color:#07C160;"></i> 微信公众号</div>
+            <div class="qr-desc">扫码关注实践动态</div>
+          </div>
+        </div>
+        <!-- 小红书 -->
+        <div class="col-lg-3 col-md-4 col-6 stagger-item">
+          <div class="qr-item">
+            <img src="assets/images/qrcode/xiaohongshu.webp" alt="小红书二维码" class="qr-img">
+            <div class="qr-label"><i class="fab fa-reddit-alien me-1" style="color:#FF2442;"></i> 小红书</div>
+            <div class="qr-desc">扫码浏览图文笔记</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 团队Logo标识 -->
+      <div class="text-center mt-4 pt-3">
+        <img src="assets/images/qrcode/logo.webp" alt="鹿耘河套 Logo" style="height:60px;width:auto;object-fit:contain;border-radius:12px;box-shadow:var(--shadow-sm);">
+        <p class="text-secondary mt-2 mb-0" style="font-size:0.9rem;">
+          <i class="fas fa-star me-1" style="color:var(--gold);"></i> 鹿耘河套实践团 · 品牌标识
+        </p>
+      </div>
+
+      <!-- 分享按钮 -->
+      <div class="mt-4 pt-3 text-center">
+        <p class="text-secondary mb-3" style="font-size:0.9rem;"><i class="fas fa-share-alt me-1"></i> 分享这个页面</p>
+        <div class="share-buttons">
+          <button class="share-btn wechat" onclick="window.open('https://mp.weixin.qq.com/s/yVlPKqsxOBoHQCXzqeCylg','_blank')">
+            <i class="fab fa-weixin"></i> 微信推文
+          </button>
+          <button class="share-btn weibo" onclick="window.open('https://service.weibo.com/share/share.php?title=北京科技大学鹿耘河套社会实践团成果展示&url='+encodeURIComponent(window.location.href),'_blank')">
+            <i class="fab fa-weibo"></i> 微博分享
+          </button>
+          <button class="share-btn copy">
+            <i class="fas fa-link"></i> 复制链接
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     页脚
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="footer-brand">
+          <img src="assets/images/logo.webp" alt="Logo" style="height:32px;width:auto;margin-right:8px;vertical-align:middle;">
+          鹿耘河套实践团
+        </div>
+        <p class="footer-desc">
+          北京科技大学鹿贝柯社会实践团 · 赴内蒙古巴彦淖尔乡村振兴主题实践。
+          用青春的脚步丈量祖国北疆，用专业的力量助力乡村振兴。
+        </p>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 style="color:#fff;font-weight:600;margin-bottom:1rem;">快速导航</h6>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 首页</a></li>
+          <li><a href="interview.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 访谈记录</a></li>
+          <li><a href="survey.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 实地调研</a></li>
+          <li><a href="visit.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 场馆参观</a></li>
+          <li><a href="lake.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 乌梁素海</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h6 style="color:#fff;font-weight:600;margin-bottom:1rem;">联系我们</h6>
+        <ul class="footer-links">
+          <li><a href="#"><i class="fab fa-weixin me-2"></i>微信公众号：鹿贝柯</a></li>
+          <li><a href="#"><i class="fab fa-tiktok me-2"></i>抖音：@鹿耘河套实践团</a></li>
+          <li><a href="#"><i class="fab fa-bilibili me-2"></i>B站：@鹿耘河套实践团</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="mb-1">
+        © 2026 北京科技大学鹿贝柯社会实践团 · 鹿耘河套小分队 &nbsp;|&nbsp;
+        <i class="fas fa-map-marker-alt"></i> 内蒙古巴彦淖尔市乌拉特中旗德岭山镇四义堂村
+      </p>
+      <p class="mb-0">
+        实践时间：2026年7月 &nbsp;|&nbsp;
+        指导单位：北京科技大学 &nbsp;|&nbsp;
+        <a href="LICENSE">许可证</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     回到顶部
+     ============================================================ -->
+<button id="backToTop" class="back-to-top" aria-label="回到顶部">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- ============================================================
+     图片灯箱
+     ============================================================ -->
+<div id="lightboxOverlay" class="lightbox-overlay">
+  <button id="lightboxClose" class="lightbox-close">&times;</button>
+  <button id="lightboxPrev" class="lightbox-nav lightbox-prev">&#10094;</button>
+  <button id="lightboxNext" class="lightbox-nav lightbox-next">&#10095;</button>
+  <img id="lightboxImg" src="" alt="放大查看">
+  <div id="lightboxCounter" class="lightbox-counter"></div>
+</div>
+
+<!-- 主脚本 -->
+<script src="assets/js/main.js"></script>
+</body>
+</html>

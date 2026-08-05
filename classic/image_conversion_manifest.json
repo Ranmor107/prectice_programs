@@ -1,0 +1,855 @@
+{
+  "site_root": "D:\\ustb-social-practice-web\\1",
+  "count": 94,
+  "source_bytes": 730914308,
+  "destination_bytes": 12750274,
+  "recovered_after_conversion": true,
+  "entries": [
+    {
+      "source": "assets/images/interview/采访丁书记 (1).JPG",
+      "destination": "assets/images/interview/采访丁书记 (1).webp",
+      "source_bytes": 10001306,
+      "destination_bytes": 90650,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访丁书记 (2).JPG",
+      "destination": "assets/images/interview/采访丁书记 (2).webp",
+      "source_bytes": 9235060,
+      "destination_bytes": 54224,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访五保户 (1).JPG",
+      "destination": "assets/images/interview/采访五保户 (1).webp",
+      "source_bytes": 9947775,
+      "destination_bytes": 98404,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访五保户 (2).JPG",
+      "destination": "assets/images/interview/采访五保户 (2).webp",
+      "source_bytes": 10631925,
+      "destination_bytes": 125650,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访五保户 (3).JPG",
+      "destination": "assets/images/interview/采访五保户 (3).webp",
+      "source_bytes": 7885488,
+      "destination_bytes": 88696,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访五保户 (4).JPG",
+      "destination": "assets/images/interview/采访五保户 (4).webp",
+      "source_bytes": 9414877,
+      "destination_bytes": 90768,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访五保户 (5).JPG",
+      "destination": "assets/images/interview/采访五保户 (5).webp",
+      "source_bytes": 7618603,
+      "destination_bytes": 67984,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访妇女干部 (1).JPG",
+      "destination": "assets/images/interview/采访妇女干部 (1).webp",
+      "source_bytes": 9141811,
+      "destination_bytes": 73586,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访妇女干部 (10).JPG",
+      "destination": "assets/images/interview/采访妇女干部 (10).webp",
+      "source_bytes": 9142998,
+      "destination_bytes": 76356,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访妇女干部 (11).JPG",
+      "destination": "assets/images/interview/采访妇女干部 (11).webp",
+      "source_bytes": 10057409,
+      "destination_bytes": 115722,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访妇女干部 (2).JPG",
+      "destination": "assets/images/interview/采访妇女干部 (2).webp",
+      "source_bytes": 9562893,
+      "destination_bytes": 80776,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访妇女干部 (3).JPG",
+      "destination": "assets/images/interview/采访妇女干部 (3).webp",
+      "source_bytes": 9981459,
+      "destination_bytes": 58310,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访妇女干部 (4).JPG",
+      "destination": "assets/images/interview/采访妇女干部 (4).webp",
+      "source_bytes": 9122391,
+      "destination_bytes": 75706,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访妇女干部 (5).JPG",
+      "destination": "assets/images/interview/采访妇女干部 (5).webp",
+      "source_bytes": 9371869,
+      "destination_bytes": 90990,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访妇女干部 (6).JPG",
+      "destination": "assets/images/interview/采访妇女干部 (6).webp",
+      "source_bytes": 9305316,
+      "destination_bytes": 82790,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访妇女干部 (7).JPG",
+      "destination": "assets/images/interview/采访妇女干部 (7).webp",
+      "source_bytes": 9162109,
+      "destination_bytes": 85710,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访妇女干部 (8).JPG",
+      "destination": "assets/images/interview/采访妇女干部 (8).webp",
+      "source_bytes": 12156657,
+      "destination_bytes": 73932,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访妇女干部 (9).JPG",
+      "destination": "assets/images/interview/采访妇女干部 (9).webp",
+      "source_bytes": 9189328,
+      "destination_bytes": 89662,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访村民 (1).JPG",
+      "destination": "assets/images/interview/采访村民 (1).webp",
+      "source_bytes": 9199841,
+      "destination_bytes": 58788,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访村民 (2).JPG",
+      "destination": "assets/images/interview/采访村民 (2).webp",
+      "source_bytes": 9074029,
+      "destination_bytes": 63386,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访村民 (3).JPG",
+      "destination": "assets/images/interview/采访村民 (3).webp",
+      "source_bytes": 9276939,
+      "destination_bytes": 77490,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访村民 (4).JPG",
+      "destination": "assets/images/interview/采访村民 (4).webp",
+      "source_bytes": 9505249,
+      "destination_bytes": 58124,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访王书记 (1).JPG",
+      "destination": "assets/images/interview/采访王书记 (1).webp",
+      "source_bytes": 8924272,
+      "destination_bytes": 58156,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访王书记 (2).JPG",
+      "destination": "assets/images/interview/采访王书记 (2).webp",
+      "source_bytes": 9941079,
+      "destination_bytes": 68260,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访王书记 (3).JPG",
+      "destination": "assets/images/interview/采访王书记 (3).webp",
+      "source_bytes": 9041059,
+      "destination_bytes": 46994,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访王书记 (4).JPG",
+      "destination": "assets/images/interview/采访王书记 (4).webp",
+      "source_bytes": 9559254,
+      "destination_bytes": 75720,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访王书记 (5).JPG",
+      "destination": "assets/images/interview/采访王书记 (5).webp",
+      "source_bytes": 9319012,
+      "destination_bytes": 73048,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访王书记 (6).JPG",
+      "destination": "assets/images/interview/采访王书记 (6).webp",
+      "source_bytes": 8591934,
+      "destination_bytes": 59904,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访辣椒合作社 (1).JPG",
+      "destination": "assets/images/interview/采访辣椒合作社 (1).webp",
+      "source_bytes": 9662856,
+      "destination_bytes": 79932,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/interview/采访辣椒合作社 (2).JPG",
+      "destination": "assets/images/interview/采访辣椒合作社 (2).webp",
+      "source_bytes": 9012690,
+      "destination_bytes": 77970,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/logo.jpg",
+      "destination": "assets/images/logo.webp",
+      "source_bytes": 145211,
+      "destination_bytes": 364086,
+      "width": 752,
+      "height": 752,
+      "lossless": true
+    },
+    {
+      "source": "assets/images/logo.png",
+      "destination": "assets/images/logo.webp",
+      "source_bytes": 635896,
+      "destination_bytes": 364086,
+      "width": 752,
+      "height": 752,
+      "lossless": true
+    },
+    {
+      "source": "assets/images/qrcode/bilibili.jpg",
+      "destination": "assets/images/qrcode/bilibili.webp",
+      "source_bytes": 12391,
+      "destination_bytes": 27396,
+      "width": 320,
+      "height": 320,
+      "lossless": true
+    },
+    {
+      "source": "assets/images/qrcode/douyin.jpg",
+      "destination": "assets/images/qrcode/douyin.webp",
+      "source_bytes": 12904,
+      "destination_bytes": 24504,
+      "width": 210,
+      "height": 320,
+      "lossless": true
+    },
+    {
+      "source": "assets/images/qrcode/logo.jpg",
+      "destination": "assets/images/qrcode/logo.webp",
+      "source_bytes": 24794,
+      "destination_bytes": 96274,
+      "width": 320,
+      "height": 320,
+      "lossless": true
+    },
+    {
+      "source": "assets/images/qrcode/wechat.jpg",
+      "destination": "assets/images/qrcode/wechat.webp",
+      "source_bytes": 33116,
+      "destination_bytes": 40992,
+      "width": 320,
+      "height": 320,
+      "lossless": true
+    },
+    {
+      "source": "assets/images/qrcode/xiaohongshu.jpg",
+      "destination": "assets/images/qrcode/xiaohongshu.webp",
+      "source_bytes": 10502,
+      "destination_bytes": 24514,
+      "width": 234,
+      "height": 320,
+      "lossless": true
+    },
+    {
+      "source": "assets/images/survey/入户调查 (1).jpg",
+      "destination": "assets/images/survey/入户调查 (1).webp",
+      "source_bytes": 2707360,
+      "destination_bytes": 126878,
+      "width": 1600,
+      "height": 1200,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/参观果园 (1).JPG",
+      "destination": "assets/images/survey/参观果园 (1).webp",
+      "source_bytes": 4690060,
+      "destination_bytes": 215620,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/参观果园 (10).JPG",
+      "destination": "assets/images/survey/参观果园 (10).webp",
+      "source_bytes": 5039980,
+      "destination_bytes": 221940,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/参观果园 (11).JPG",
+      "destination": "assets/images/survey/参观果园 (11).webp",
+      "source_bytes": 4780565,
+      "destination_bytes": 195496,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/参观果园 (12).JPG",
+      "destination": "assets/images/survey/参观果园 (12).webp",
+      "source_bytes": 4546469,
+      "destination_bytes": 197372,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/参观果园 (13).JPG",
+      "destination": "assets/images/survey/参观果园 (13).webp",
+      "source_bytes": 4668564,
+      "destination_bytes": 203108,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/参观果园 (2).JPG",
+      "destination": "assets/images/survey/参观果园 (2).webp",
+      "source_bytes": 5229842,
+      "destination_bytes": 263812,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/参观果园 (3).JPG",
+      "destination": "assets/images/survey/参观果园 (3).webp",
+      "source_bytes": 6364311,
+      "destination_bytes": 398958,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/参观果园 (4).JPG",
+      "destination": "assets/images/survey/参观果园 (4).webp",
+      "source_bytes": 6454748,
+      "destination_bytes": 403322,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/参观果园 (5).JPG",
+      "destination": "assets/images/survey/参观果园 (5).webp",
+      "source_bytes": 3789140,
+      "destination_bytes": 95720,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/参观果园 (6).JPG",
+      "destination": "assets/images/survey/参观果园 (6).webp",
+      "source_bytes": 4571431,
+      "destination_bytes": 177406,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/参观果园 (7).JPG",
+      "destination": "assets/images/survey/参观果园 (7).webp",
+      "source_bytes": 4776596,
+      "destination_bytes": 212402,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/参观果园 (8).JPG",
+      "destination": "assets/images/survey/参观果园 (8).webp",
+      "source_bytes": 4932313,
+      "destination_bytes": 248988,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/参观果园 (9).JPG",
+      "destination": "assets/images/survey/参观果园 (9).webp",
+      "source_bytes": 5603042,
+      "destination_bytes": 335386,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/辣椒地考察 (1).JPG",
+      "destination": "assets/images/survey/辣椒地考察 (1).webp",
+      "source_bytes": 5211556,
+      "destination_bytes": 250580,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/辣椒地考察 (10).JPG",
+      "destination": "assets/images/survey/辣椒地考察 (10).webp",
+      "source_bytes": 5875707,
+      "destination_bytes": 348612,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/辣椒地考察 (11).JPG",
+      "destination": "assets/images/survey/辣椒地考察 (11).webp",
+      "source_bytes": 5648859,
+      "destination_bytes": 327862,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/辣椒地考察 (2).JPG",
+      "destination": "assets/images/survey/辣椒地考察 (2).webp",
+      "source_bytes": 4494531,
+      "destination_bytes": 201904,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/辣椒地考察 (3).JPG",
+      "destination": "assets/images/survey/辣椒地考察 (3).webp",
+      "source_bytes": 3204403,
+      "destination_bytes": 61752,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/辣椒地考察 (4).JPG",
+      "destination": "assets/images/survey/辣椒地考察 (4).webp",
+      "source_bytes": 6489500,
+      "destination_bytes": 385400,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/辣椒地考察 (5).JPG",
+      "destination": "assets/images/survey/辣椒地考察 (5).webp",
+      "source_bytes": 3784132,
+      "destination_bytes": 102466,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/辣椒地考察 (6).JPG",
+      "destination": "assets/images/survey/辣椒地考察 (6).webp",
+      "source_bytes": 5752580,
+      "destination_bytes": 318440,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/辣椒地考察 (7).JPG",
+      "destination": "assets/images/survey/辣椒地考察 (7).webp",
+      "source_bytes": 5510918,
+      "destination_bytes": 278140,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/辣椒地考察 (8).JPG",
+      "destination": "assets/images/survey/辣椒地考察 (8).webp",
+      "source_bytes": 5544497,
+      "destination_bytes": 280072,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/survey/辣椒地考察 (9).JPG",
+      "destination": "assets/images/survey/辣椒地考察 (9).webp",
+      "source_bytes": 5026898,
+      "destination_bytes": 225502,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/乡村振兴主题馆 (1).JPG",
+      "destination": "assets/images/visit/乡村振兴主题馆 (1).webp",
+      "source_bytes": 10312331,
+      "destination_bytes": 70434,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/乡村振兴主题馆 (2).JPG",
+      "destination": "assets/images/visit/乡村振兴主题馆 (2).webp",
+      "source_bytes": 8918110,
+      "destination_bytes": 72784,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/乡村振兴主题馆 (3).JPG",
+      "destination": "assets/images/visit/乡村振兴主题馆 (3).webp",
+      "source_bytes": 8013676,
+      "destination_bytes": 99276,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/乡村振兴主题馆 (4).JPG",
+      "destination": "assets/images/visit/乡村振兴主题馆 (4).webp",
+      "source_bytes": 9186625,
+      "destination_bytes": 109812,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/乡村振兴主题馆 (5).JPG",
+      "destination": "assets/images/visit/乡村振兴主题馆 (5).webp",
+      "source_bytes": 11178064,
+      "destination_bytes": 181746,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/乡村振兴主题馆 (6).JPG",
+      "destination": "assets/images/visit/乡村振兴主题馆 (6).webp",
+      "source_bytes": 12301186,
+      "destination_bytes": 234334,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/乡村振兴主题馆 (7).JPG",
+      "destination": "assets/images/visit/乡村振兴主题馆 (7).webp",
+      "source_bytes": 10394112,
+      "destination_bytes": 167112,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/乡村振兴主题馆 (8).JPG",
+      "destination": "assets/images/visit/乡村振兴主题馆 (8).webp",
+      "source_bytes": 11749463,
+      "destination_bytes": 195852,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (1).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (1).webp",
+      "source_bytes": 10031316,
+      "destination_bytes": 91752,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (10).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (10).webp",
+      "source_bytes": 10793338,
+      "destination_bytes": 103014,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (11).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (11).webp",
+      "source_bytes": 10849799,
+      "destination_bytes": 102942,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (12).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (12).webp",
+      "source_bytes": 9812711,
+      "destination_bytes": 97590,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (13).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (13).webp",
+      "source_bytes": 10418923,
+      "destination_bytes": 114862,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (14).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (14).webp",
+      "source_bytes": 10509909,
+      "destination_bytes": 108486,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (15).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (15).webp",
+      "source_bytes": 10874831,
+      "destination_bytes": 127686,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (16).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (16).webp",
+      "source_bytes": 9999490,
+      "destination_bytes": 107712,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (17).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (17).webp",
+      "source_bytes": 8338248,
+      "destination_bytes": 75834,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (18).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (18).webp",
+      "source_bytes": 9790697,
+      "destination_bytes": 83332,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (2).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (2).webp",
+      "source_bytes": 10351410,
+      "destination_bytes": 76080,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (3).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (3).webp",
+      "source_bytes": 10616551,
+      "destination_bytes": 64928,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (4).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (4).webp",
+      "source_bytes": 10695912,
+      "destination_bytes": 108660,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (5).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (5).webp",
+      "source_bytes": 10107159,
+      "destination_bytes": 96512,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (6).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (6).webp",
+      "source_bytes": 10047557,
+      "destination_bytes": 87662,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (7).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (7).webp",
+      "source_bytes": 10469107,
+      "destination_bytes": 103492,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (8).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (8).webp",
+      "source_bytes": 8056389,
+      "destination_bytes": 73764,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆介绍 (9).JPG",
+      "destination": "assets/images/visit/村史馆介绍 (9).webp",
+      "source_bytes": 10168452,
+      "destination_bytes": 79460,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆展品(无人 (1).JPG",
+      "destination": "assets/images/visit/村史馆展品(无人 (1).webp",
+      "source_bytes": 8235199,
+      "destination_bytes": 77822,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆展品(无人 (2).JPG",
+      "destination": "assets/images/visit/村史馆展品(无人 (2).webp",
+      "source_bytes": 10116052,
+      "destination_bytes": 68740,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆展品(无人 (3).JPG",
+      "destination": "assets/images/visit/村史馆展品(无人 (3).webp",
+      "source_bytes": 8338960,
+      "destination_bytes": 83182,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆展品(无人 (4).JPG",
+      "destination": "assets/images/visit/村史馆展品(无人 (4).webp",
+      "source_bytes": 9726680,
+      "destination_bytes": 76844,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆展品(无人 (5).JPG",
+      "destination": "assets/images/visit/村史馆展品(无人 (5).webp",
+      "source_bytes": 13053786,
+      "destination_bytes": 172088,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    },
+    {
+      "source": "assets/images/visit/村史馆展品(无人 (6).JPG",
+      "destination": "assets/images/visit/村史馆展品(无人 (6).webp",
+      "source_bytes": 9847961,
+      "destination_bytes": 99802,
+      "width": 1600,
+      "height": 1067,
+      "lossless": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.idea/
+.vscode/
+*.swp
+
+# Temporary and generated files
+~$*
+*.tmp
+*.log
+__pycache__/
+*.py[cod]
+
+# Local archives are not part of the website source
+*.zip
+*.7z
+*.rar

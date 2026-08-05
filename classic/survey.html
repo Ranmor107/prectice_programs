@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>实地调研 | 鹿耘河套实践团</title>
+  <meta name="description" content="鹿耘河套实践团实地产业调研 - 入户调查、果园参观、辣椒基地考察">
+  <link href="assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="assets/vendor/offline-icons.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- 导航栏 -->
+<nav class="navbar navbar-expand-lg header-nav fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="assets/images/logo.webp" alt="鹿耘河套 Logo">
+      <span>鹿耘河套</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="导航菜单">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>首页</a></li>
+        <li class="nav-item"><a class="nav-link" href="fieldwork.html"><i class="fas fa-camera-retro me-1"></i>田野足迹</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="fas fa-microphone me-1"></i>访谈记录</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="interview.html#interview-villager">👥 村民集体访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-wang">👤 王书记访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-ding">👤 丁书记访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-woman">👩 妇女干部访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-coop">🌶️ 辣椒合作社访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-five">❤️ 五保户访谈</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown"><i class="fas fa-leaf me-1"></i>实地调研</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#family">🏠 入户经济调查</a></li>
+            <li><a class="dropdown-item" href="#orchard">🍎 果园产业参观</a></li>
+            <li><a class="dropdown-item" href="#pepper">🌶️ 辣椒基地考察</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="fas fa-landmark me-1"></i>场馆参观</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="visit.html#village-hall">🏛️ 村史馆纪实</a></li>
+            <li><a class="dropdown-item" href="visit.html#rural-hall">🌾 乡村振兴主题馆</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="lake.html"><i class="fas fa-water me-1"></i>乌梁素海</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#team"><i class="fas fa-users me-1"></i>我们的团队</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 移动端侧边导航 -->
+<div class="offcanvas offcanvas-start text-bg-primary" id="mobileMenu" tabindex="-1">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title fw-bold"><i class="fas fa-map-signs me-2"></i>导航菜单</h5>
+    <button class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="nav flex-column">
+      <li class="nav-item"><a class="nav-link text-white" href="index.html"><i class="fas fa-home me-2"></i>首页</a></li>
+      <li class="nav-item mt-2"><a class="nav-link text-white" href="fieldwork.html"><i class="fas fa-camera-retro me-2"></i>田野足迹</a></li>
+      <li class="nav-item mt-2"><a class="nav-link text-white" href="interview.html"><i class="fas fa-microphone me-2"></i>访谈记录</a></li>
+      <li class="nav-item mt-2">
+        <a class="nav-link text-white dropdown-toggle" data-bs-toggle="collapse" href="#m-survey">📋 实地调研</a>
+        <div class="collapse ps-4 mt-1" id="m-survey">
+          <a class="nav-link text-white py-1" href="#family">🏠 入户调查</a>
+          <a class="nav-link text-white py-1" href="#orchard">🍎 果园参观</a>
+          <a class="nav-link text-white py-1" href="#pepper">🌶️ 辣椒基地</a>
+        </div>
+      </li>
+      <li class="nav-item mt-2"><a class="nav-link text-white" href="visit.html"><i class="fas fa-landmark me-2"></i>场馆参观</a></li>
+      <li class="nav-item mt-2"><a class="nav-link text-white" href="lake.html"><i class="fas fa-water me-2"></i>乌梁素海</a></li>
+      <li class="nav-item mt-2"><a class="nav-link text-white" href="index.html#team"><i class="fas fa-users me-2"></i>我们的团队</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- 页面标题 -->
+<section class="hero-section" style="padding:calc(72px + 2rem) 0 3rem;">
+  <div class="container text-center">
+    <div class="hero-badge"><i class="fas fa-seedling me-2"></i>产业调研</div>
+    <h1>实地<span class="highlight">产业调研</span></h1>
+    <p class="hero-desc mx-auto" style="max-width:600px;">
+      走入田间地头，深入农户家中，实地考察四义堂村特色产业发展现状。
+    </p>
+    <div class="hero-stats justify-content-center">
+      <div class="hero-stat-item">
+        <span class="number"><span class="count-up" data-target="3">0</span></span>
+        <span class="label">调研项目</span>
+      </div>
+      <div class="hero-stat-item">
+        <span class="number"><span class="count-up" data-target="25">0</span><span>+</span></span>
+        <span class="label">纪实照片</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="container py-4">
+
+  <!-- 右侧悬浮目录 -->
+  <aside class="toc-sidebar">
+    <h5>📑 调研目录</h5>
+    <ul class="toc-nav">
+      <li><a href="#family">一、入户经济调查</a></li>
+      <li><a href="#orchard">二、果园产业参观</a></li>
+      <li><a href="#pepper">三、辣椒基地考察</a></li>
+    </ul>
+  </aside>
+
+  <!-- ===== 一、入户调查 ===== -->
+  <section id="family" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--primary);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">1</span>
+      农户入户经济调查
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>调研说明：</strong>进入村民家中实地走访，登记家庭年收入、种植面积、医疗教育支出等基础经济台账，实拍纪实照片1张。</p>
+    </div>
+    <div class="photo-full photo-item">
+      <img src="assets/images/survey/入户调查 (1).webp" alt="农户入户调查">
+    </div>
+  </section>
+
+  <hr class="section-hr">
+
+  <!-- ===== 二、参观果园 ===== -->
+  <section id="orchard" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--green);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">2</span>
+      果园产业实地参观
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>调研说明：</strong>实地走访村内特色果园，了解果树种植周期、采摘销路、果园增收模式，完整实拍素材13张。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/参观果园 (1).webp" alt="果园1"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/参观果园 (2).webp" alt="果园2"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/参观果园 (3).webp" alt="果园3"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/参观果园 (4).webp" alt="果园4"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/参观果园 (5).webp" alt="果园5"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/参观果园 (6).webp" alt="果园6"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/参观果园 (7).webp" alt="果园7"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/参观果园 (8).webp" alt="果园8"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/参观果园 (9).webp" alt="果园9"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/参观果园 (10).webp" alt="果园10"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/参观果园 (11).webp" alt="果园11"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/参观果园 (12).webp" alt="果园12"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/参观果园 (13).webp" alt="果园13"></div>
+    </div>
+  </section>
+
+  <hr class="section-hr">
+
+  <!-- ===== 三、辣椒地考察 ===== -->
+  <section id="pepper" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--orange);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">3</span>
+      辣椒种植基地实地考察
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>调研说明：</strong>村内支柱辣椒产业实地记录，观察田间管护、采收流程，与在地农户交流种植收益，实拍素材11张。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/辣椒地考察 (1).webp" alt="辣椒地1"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/辣椒地考察 (2).webp" alt="辣椒地2"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/辣椒地考察 (3).webp" alt="辣椒地3"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/辣椒地考察 (4).webp" alt="辣椒地4"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/辣椒地考察 (5).webp" alt="辣椒地5"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/辣椒地考察 (6).webp" alt="辣椒地6"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/辣椒地考察 (7).webp" alt="辣椒地7"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/辣椒地考察 (8).webp" alt="辣椒地8"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/辣椒地考察 (9).webp" alt="辣椒地9"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/辣椒地考察 (10).webp" alt="辣椒地10"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/survey/辣椒地考察 (11).webp" alt="辣椒地11"></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- 页脚 -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="footer-brand">
+          <img src="assets/images/logo.webp" alt="Logo" style="height:32px;width:auto;margin-right:8px;vertical-align:middle;">
+          鹿耘河套实践团
+        </div>
+        <p class="footer-desc">北京科技大学鹿贝柯社会实践团 · 赴内蒙古巴彦淖尔乡村振兴主题实践。</p>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 style="color:#fff;font-weight:600;margin-bottom:1rem;">快速导航</h6>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 首页</a></li>
+          <li><a href="interview.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 访谈记录</a></li>
+          <li><a href="survey.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 实地调研</a></li>
+          <li><a href="visit.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 场馆参观</a></li>
+          <li><a href="lake.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 乌梁素海</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h6 style="color:#fff;font-weight:600;margin-bottom:1rem;">联系我们</h6>
+        <ul class="footer-links">
+          <li><a href="#"><i class="fab fa-weixin me-2"></i>微信公众号：鹿贝柯</a></li>
+          <li><a href="#"><i class="fab fa-tiktok me-2"></i>抖音：@鹿耘河套实践团</a></li>
+          <li><a href="#"><i class="fab fa-bilibili me-2"></i>B站：@鹿耘河套实践团</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="mb-1">© 2026 北京科技大学鹿贝柯社会实践团 · 鹿耘河套小分队</p>
+      <p class="mb-0">实践时间：2026年7月 · 指导单位：北京科技大学</p>
+    </div>
+  </div>
+</footer>
+
+<!-- 回到顶部 -->
+<button id="backToTop" class="back-to-top" aria-label="回到顶部"><i class="fas fa-arrow-up"></i></button>
+
+<!-- 图片灯箱 -->
+<div id="lightboxOverlay" class="lightbox-overlay">
+  <button id="lightboxClose" class="lightbox-close">&times;</button>
+  <button id="lightboxPrev" class="lightbox-nav lightbox-prev">&#10094;</button>
+  <button id="lightboxNext" class="lightbox-nav lightbox-next">&#10095;</button>
+  <img id="lightboxImg" src="" alt="放大查看">
+  <div id="lightboxCounter" class="lightbox-counter"></div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

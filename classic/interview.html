@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>访谈记录 | 鹿耘河套实践团</title>
+  <meta name="description" content="鹿耘河套实践团基层访谈纪实 - 村民、书记、合作社等多群体访谈记录">
+  <link href="assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="assets/vendor/offline-icons.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     导航栏
+     ============================================================ -->
+<nav class="navbar navbar-expand-lg header-nav fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="assets/images/logo.webp" alt="鹿耘河套 Logo">
+      <span>鹿耘河套</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="导航菜单">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>首页</a></li>
+        <li class="nav-item"><a class="nav-link" href="fieldwork.html"><i class="fas fa-camera-retro me-1"></i>田野足迹</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown"><i class="fas fa-microphone me-1"></i>访谈记录</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#interview-villager">👥 村民集体访谈</a></li>
+            <li><a class="dropdown-item" href="#interview-wang">👤 王书记访谈</a></li>
+            <li><a class="dropdown-item" href="#interview-ding">👤 丁书记访谈</a></li>
+            <li><a class="dropdown-item" href="#interview-woman">👩 妇女干部访谈</a></li>
+            <li><a class="dropdown-item" href="#interview-coop">🌶️ 辣椒合作社访谈</a></li>
+            <li><a class="dropdown-item" href="#interview-five">❤️ 五保户访谈</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="fas fa-leaf me-1"></i>实地调研</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="survey.html#family">🏠 入户经济调查</a></li>
+            <li><a class="dropdown-item" href="survey.html#orchard">🍎 果园产业参观</a></li>
+            <li><a class="dropdown-item" href="survey.html#pepper">🌶️ 辣椒基地考察</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="fas fa-landmark me-1"></i>场馆参观</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="visit.html#village-hall">🏛️ 村史馆纪实</a></li>
+            <li><a class="dropdown-item" href="visit.html#rural-hall">🌾 乡村振兴主题馆</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="lake.html"><i class="fas fa-water me-1"></i>乌梁素海</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#team"><i class="fas fa-users me-1"></i>我们的团队</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 移动端侧边导航（与首页一致，略缩略） -->
+<div class="offcanvas offcanvas-start text-bg-primary" id="mobileMenu" tabindex="-1">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title fw-bold"><i class="fas fa-map-signs me-2"></i>导航菜单</h5>
+    <button class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="nav flex-column">
+      <li class="nav-item"><a class="nav-link text-white" href="index.html"><i class="fas fa-home me-2"></i>首页</a></li>
+      <li class="nav-item mt-2"><a class="nav-link text-white" href="fieldwork.html"><i class="fas fa-camera-retro me-2"></i>田野足迹</a></li>
+      <li class="nav-item mt-2">
+        <a class="nav-link text-white dropdown-toggle" data-bs-toggle="collapse" href="#m-interview">📝 访谈记录</a>
+        <div class="collapse ps-4 mt-1" id="m-interview">
+          <a class="nav-link text-white py-1" href="#interview-villager">👥 村民访谈</a>
+          <a class="nav-link text-white py-1" href="#interview-wang">👤 王书记</a>
+          <a class="nav-link text-white py-1" href="#interview-ding">👤 丁书记</a>
+          <a class="nav-link text-white py-1" href="#interview-woman">👩 妇女干部</a>
+          <a class="nav-link text-white py-1" href="#interview-coop">🌶️ 合作社</a>
+          <a class="nav-link text-white py-1" href="#interview-five">❤️ 五保户</a>
+        </div>
+      </li>
+      <li class="nav-item mt-2">
+        <a class="nav-link text-white" href="survey.html"><i class="fas fa-leaf me-2"></i>实地调研</a>
+      </li>
+      <li class="nav-item mt-2">
+        <a class="nav-link text-white" href="visit.html"><i class="fas fa-landmark me-2"></i>场馆参观</a>
+      </li>
+      <li class="nav-item mt-2"><a class="nav-link text-white" href="lake.html"><i class="fas fa-water me-2"></i>乌梁素海</a></li>
+      <li class="nav-item mt-2"><a class="nav-link text-white" href="index.html#team"><i class="fas fa-users me-2"></i>我们的团队</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============================================================
+     页面标题
+     ============================================================ -->
+<section class="hero-section" style="padding:calc(72px + 2rem) 0 3rem;">
+  <div class="container text-center">
+    <div class="hero-badge"><i class="fas fa-microphone me-2"></i>基层访谈</div>
+    <h1>基层访谈<span class="highlight">完整纪实</span></h1>
+    <p class="hero-desc mx-auto" style="max-width:600px;">
+      对话村内6类不同群体，倾听最真实的基层声音，记录乡村振兴路上的每一个故事。
+    </p>
+    <div class="hero-stats justify-content-center">
+      <div class="hero-stat-item">
+        <span class="number"><span class="count-up" data-target="6">0</span></span>
+        <span class="label">访谈场次</span>
+      </div>
+      <div class="hero-stat-item">
+        <span class="number"><span class="count-up" data-target="30">0</span><span>+</span></span>
+        <span class="label">访谈对象</span>
+      </div>
+      <div class="hero-stat-item">
+        <span class="number"><span class="count-up" data-target="30">0</span><span>+</span></span>
+        <span class="label">纪实照片</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="container py-4">
+
+  <!-- 右侧悬浮目录 -->
+  <aside class="toc-sidebar">
+    <h5>📑 访谈目录</h5>
+    <ul class="toc-nav">
+      <li><a href="#interview-villager">一、村民集体访谈</a></li>
+      <li><a href="#interview-wang">二、王书记访谈</a></li>
+      <li><a href="#interview-ding">三、丁书记访谈</a></li>
+      <li><a href="#interview-woman">四、妇女干部访谈</a></li>
+      <li><a href="#interview-coop">五、辣椒合作社</a></li>
+      <li><a href="#interview-five">六、五保户访谈</a></li>
+    </ul>
+  </aside>
+
+  <!-- ===== 1、村民访谈 ===== -->
+  <section id="interview-villager" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--primary);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">1</span>
+      村民集体访谈
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>访谈说明：</strong>走访村内普通农户，了解家庭收入、种植难题、村内基础设施诉求，共拍摄纪实照片4张。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-3 col-md-6 photo-item"><img src="assets/images/interview/采访村民 (1).webp" alt="村民访谈1"></div>
+      <div class="col-lg-3 col-md-6 photo-item"><img src="assets/images/interview/采访村民 (2).webp" alt="村民访谈2"></div>
+      <div class="col-lg-3 col-md-6 photo-item"><img src="assets/images/interview/采访村民 (3).webp" alt="村民访谈3"></div>
+      <div class="col-lg-3 col-md-6 photo-item"><img src="assets/images/interview/采访村民 (4).webp" alt="村民访谈4"></div>
+    </div>
+  </section>
+
+  <hr class="section-hr">
+
+  <!-- ===== 2、王书记访谈 ===== -->
+  <section id="interview-wang" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--green);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">2</span>
+      王书记访谈
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>访谈说明：</strong>村主要负责人，整体介绍村集体经济、辣椒产业规划、未来乡村建设方案，实拍照片6张。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访王书记 (1).webp" alt="王书记访谈1"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访王书记 (2).webp" alt="王书记访谈2"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访王书记 (3).webp" alt="王书记访谈3"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访王书记 (4).webp" alt="王书记访谈4"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访王书记 (5).webp" alt="王书记访谈5"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访王书记 (6).webp" alt="王书记访谈6"></div>
+    </div>
+  </section>
+
+  <hr class="section-hr">
+
+  <!-- ===== 3、丁书记访谈 ===== -->
+  <section id="interview-ding" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--gold);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">3</span>
+      丁书记访谈
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>访谈说明：</strong>分管民生、民政工作村干部，重点讲解低保、养老、帮扶政策落地情况，实拍照片2张。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-6 col-md-6 photo-item"><img src="assets/images/interview/采访丁书记 (1).webp" alt="丁书记访谈1"></div>
+      <div class="col-lg-6 col-md-6 photo-item"><img src="assets/images/interview/采访丁书记 (2).webp" alt="丁书记访谈2"></div>
+    </div>
+  </section>
+
+  <hr class="section-hr">
+
+  <!-- ===== 4、妇女干部访谈 ===== -->
+  <section id="interview-woman" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--orange);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">4</span>
+      妇女干部访谈
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>访谈说明：</strong>村妇联负责人，介绍妇女就业、特色手工、家庭教育、巾帼帮扶工作，素材最多，实拍照片11张。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访妇女干部 (1).webp" alt="妇女干部1"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访妇女干部 (2).webp" alt="妇女干部2"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访妇女干部 (3).webp" alt="妇女干部3"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访妇女干部 (4).webp" alt="妇女干部4"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访妇女干部 (5).webp" alt="妇女干部5"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访妇女干部 (6).webp" alt="妇女干部6"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访妇女干部 (7).webp" alt="妇女干部7"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访妇女干部 (8).webp" alt="妇女干部8"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访妇女干部 (9).webp" alt="妇女干部9"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访妇女干部 (10).webp" alt="妇女干部10"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访妇女干部 (11).webp" alt="妇女干部11"></div>
+    </div>
+  </section>
+
+  <hr class="section-hr">
+
+  <!-- ===== 5、辣椒合作社 ===== -->
+  <section id="interview-coop" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--green);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">5</span>
+      辣椒合作社负责人访谈
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>访谈说明：</strong>村内特色辣椒产业带头人，结合产品与合作社经营现场，讲解种植、收购、加工和销售之间的产业联系。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访辣椒合作社 (1).webp" alt="合作社访谈现场一"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访辣椒合作社 (2).webp" alt="合作社访谈现场二"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/update/cooperative-interview.webp" alt="负责人在产品展架前介绍辣椒合作社经营情况" loading="lazy" decoding="async"></div>
+    </div>
+  </section>
+
+  <hr class="section-hr">
+
+  <!-- ===== 6、五保户访谈 ===== -->
+  <section id="interview-five" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--primary);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">6</span>
+      五保户群众访谈
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>访谈说明：</strong>走访村内五保老人，了解日常照料、医疗、住房保障政策落实感受，实拍照片5张。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访五保户 (1).webp" alt="五保户1"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访五保户 (2).webp" alt="五保户2"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访五保户 (3).webp" alt="五保户3"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访五保户 (4).webp" alt="五保户4"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/interview/采访五保户 (5).webp" alt="五保户5"></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     页脚
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="footer-brand">
+          <img src="assets/images/logo.webp" alt="Logo" style="height:32px;width:auto;margin-right:8px;vertical-align:middle;">
+          鹿耘河套实践团
+        </div>
+        <p class="footer-desc">
+          北京科技大学鹿贝柯社会实践团 · 赴内蒙古巴彦淖尔乡村振兴主题实践。
+        </p>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 style="color:#fff;font-weight:600;margin-bottom:1rem;">快速导航</h6>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 首页</a></li>
+          <li><a href="interview.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 访谈记录</a></li>
+          <li><a href="survey.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 实地调研</a></li>
+          <li><a href="visit.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 场馆参观</a></li>
+          <li><a href="lake.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 乌梁素海</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h6 style="color:#fff;font-weight:600;margin-bottom:1rem;">联系我们</h6>
+        <ul class="footer-links">
+          <li><a href="#"><i class="fab fa-weixin me-2"></i>微信公众号：鹿贝柯</a></li>
+          <li><a href="#"><i class="fab fa-tiktok me-2"></i>抖音：@鹿耘河套实践团</a></li>
+          <li><a href="#"><i class="fab fa-bilibili me-2"></i>B站：@鹿耘河套实践团</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="mb-1">© 2026 北京科技大学鹿贝柯社会实践团 · 鹿耘河套小分队</p>
+      <p class="mb-0">实践时间：2026年7月 · 指导单位：北京科技大学</p>
+    </div>
+  </div>
+</footer>
+
+<!-- 回到顶部 -->
+<button id="backToTop" class="back-to-top" aria-label="回到顶部"><i class="fas fa-arrow-up"></i></button>
+
+<!-- 图片灯箱 -->
+<div id="lightboxOverlay" class="lightbox-overlay">
+  <button id="lightboxClose" class="lightbox-close">&times;</button>
+  <button id="lightboxPrev" class="lightbox-nav lightbox-prev">&#10094;</button>
+  <button id="lightboxNext" class="lightbox-nav lightbox-next">&#10095;</button>
+  <img id="lightboxImg" src="" alt="放大查看">
+  <div id="lightboxCounter" class="lightbox-counter"></div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+/* Minimal offline icon layer for the legacy site.
+   It preserves the existing Font Awesome class contract without webfonts. */
+.fas,
+.far,
+.fab {
+  display: inline-block;
+  min-width: 1.15em;
+  font-family: "Microsoft YaHei", "Segoe UI Symbol", sans-serif;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  text-rendering: auto;
+}
+
+.fa-arrow-down::before { content: "↓"; }
+.fa-arrow-left::before { content: "←"; }
+.fa-arrow-right::before { content: "→"; }
+.fa-arrow-up::before { content: "↑"; }
+.fa-bilibili::before { content: "B"; }
+.fa-binoculars::before { content: "◎"; }
+.fa-camera::before,
+.fa-camera-retro::before { content: "▣"; }
+.fa-chart-bar::before { content: "▥"; }
+.fa-chevron-right::before { content: "›"; }
+.fa-clipboard-check::before { content: "✓"; }
+.fa-code::before { content: "‹›"; }
+.fa-compass::before { content: "◇"; }
+.fa-edit::before,
+.fa-pen-fancy::before { content: "✎"; }
+.fa-external-link-alt::before,
+.fa-share-alt::before { content: "↗"; }
+.fa-feather-alt::before { content: "〆"; }
+.fa-history::before { content: "◷"; }
+.fa-home::before { content: "⌂"; }
+.fa-images::before { content: "▦"; }
+.fa-landmark::before { content: "▤"; }
+.fa-leaf::before,
+.fa-seedling::before { content: "♧"; }
+.fa-link::before { content: "∞"; }
+.fa-map-marker-alt::before,
+.fa-map-pin::before { content: "•"; }
+.fa-map-signs::before { content: "⇄"; }
+.fa-microphone::before { content: "◉"; }
+.fa-newspaper::before { content: "▧"; }
+.fa-qrcode::before { content: "▦"; }
+.fa-reddit-alien::before { content: "R"; }
+.fa-star::before { content: "★"; }
+.fa-sun::before { content: "☀"; }
+.fa-tiktok::before { content: "♪"; }
+.fa-user-graduate::before { content: "人"; }
+.fa-users::before { content: "众"; }
+.fa-video::before { content: "▶"; }
+.fa-water::before { content: "≋"; }
+.fa-weibo::before { content: "博"; }
+.fa-weixin::before { content: "微"; }

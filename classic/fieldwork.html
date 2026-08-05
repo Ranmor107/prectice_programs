@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>田野足迹 | 鹿耘河套实践团</title>
+  <meta name="description" content="鹿耘河套实践团田野足迹 - 葵花地、红薯地、西瓜采收等田间纪实">
+  <link href="assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="assets/vendor/offline-icons.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- 导航栏 -->
+<nav class="navbar navbar-expand-lg header-nav fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="assets/images/logo.webp" alt="鹿耘河套 Logo">
+      <span>鹿耘河套</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="导航菜单">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>首页</a></li>
+        <li class="nav-item"><a class="nav-link active" href="fieldwork.html"><i class="fas fa-camera-retro me-1"></i>田野足迹</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="fas fa-microphone me-1"></i>访谈记录</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="interview.html#interview-villager">👥 村民集体访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-wang">👤 王书记访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-ding">👤 丁书记访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-woman">👩 妇女干部访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-coop">🌶️ 辣椒合作社访谈</a></li>
+            <li><a class="dropdown-item" href="interview.html#interview-five">❤️ 五保户访谈</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="fas fa-leaf me-1"></i>实地调研</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="survey.html#family">🏠 入户经济调查</a></li>
+            <li><a class="dropdown-item" href="survey.html#orchard">🍎 果园产业参观</a></li>
+            <li><a class="dropdown-item" href="survey.html#pepper">🌶️ 辣椒基地考察</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="fas fa-landmark me-1"></i>场馆参观</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="visit.html#village-hall">🏛️ 村史馆纪实</a></li>
+            <li><a class="dropdown-item" href="visit.html#rural-hall">🌾 乡村振兴主题馆</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="lake.html"><i class="fas fa-water me-1"></i>乌梁素海</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#team"><i class="fas fa-users me-1"></i>我们的团队</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 移动端侧边导航 -->
+<div class="offcanvas offcanvas-start text-bg-primary" id="mobileMenu" tabindex="-1">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title fw-bold"><i class="fas fa-map-signs me-2"></i>导航菜单</h5>
+    <button class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="nav flex-column">
+      <li class="nav-item"><a class="nav-link text-white" href="index.html"><i class="fas fa-home me-2"></i>首页</a></li>
+      <li class="nav-item mt-2"><a class="nav-link text-white active" href="fieldwork.html"><i class="fas fa-camera-retro me-2"></i>田野足迹</a></li>
+      <li class="nav-item mt-2">
+        <a class="nav-link text-white dropdown-toggle" data-bs-toggle="collapse" href="#m-field">
+          <i class="fas fa-images me-2"></i>田野主题
+        </a>
+        <div class="collapse ps-4 mt-1" id="m-field">
+          <a class="nav-link text-white py-1" href="#sunflower">🌻 葵花地</a>
+          <a class="nav-link text-white py-1" href="#sweetpotato">🍠 红薯地</a>
+          <a class="nav-link text-white py-1" href="#watermelon">🍉 西瓜分瓜</a>
+          <a class="nav-link text-white py-1" href="#watermelon-load">🚚 西瓜装运</a>
+          <a class="nav-link text-white py-1" href="#dasheng">🏘️ 大圣村</a>
+          <a class="nav-link text-white py-1" href="#day2">📷 DAY2 实拍</a>
+          <a class="nav-link text-white py-1" href="#midterm">📝 中期复盘</a>
+        </div>
+      </li>
+      <li class="nav-item mt-2"><a class="nav-link text-white" href="interview.html"><i class="fas fa-microphone me-2"></i>访谈记录</a></li>
+      <li class="nav-item mt-2"><a class="nav-link text-white" href="survey.html"><i class="fas fa-leaf me-2"></i>实地调研</a></li>
+      <li class="nav-item mt-2"><a class="nav-link text-white" href="visit.html"><i class="fas fa-landmark me-2"></i>场馆参观</a></li>
+      <li class="nav-item mt-2"><a class="nav-link text-white" href="lake.html"><i class="fas fa-water me-2"></i>乌梁素海</a></li>
+      <li class="nav-item mt-2"><a class="nav-link text-white" href="index.html#team"><i class="fas fa-users me-2"></i>我们的团队</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- 页面标题 -->
+<section class="hero-section" style="padding:calc(72px + 2rem) 0 3rem;">
+  <div class="container text-center">
+    <div class="hero-badge"><i class="fas fa-camera-retro me-2"></i>田野足迹</div>
+    <h1>田间地头<span class="highlight">光影纪实</span></h1>
+    <p class="hero-desc mx-auto" style="max-width:600px;">
+      从葵花金黄到红薯飘香，从西瓜丰收到乡村院落，
+      我们用镜头记录四义堂村田野里最真实的振兴图景。
+    </p>
+    <div class="hero-stats justify-content-center">
+      <div class="hero-stat-item">
+        <span class="number"><span class="count-up" data-target="6">0</span></span>
+        <span class="label">田野主题</span>
+      </div>
+      <div class="hero-stat-item">
+        <span class="number"><span class="count-up" data-target="36">0</span></span>
+        <span class="label">精选影像</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="container py-4">
+
+  <!-- 右侧悬浮目录 -->
+  <aside class="toc-sidebar">
+    <h5>📑 田野目录</h5>
+    <ul class="toc-nav">
+      <li><a href="#sunflower">🌻 葵花地</a></li>
+      <li><a href="#sweetpotato">🍠 红薯地</a></li>
+      <li><a href="#watermelon">🍉 西瓜分瓜</a></li>
+      <li><a href="#watermelon-load">🚚 西瓜装运</a></li>
+      <li><a href="#dasheng">🏘️ 大圣村</a></li>
+      <li><a href="#day2">📷 DAY2 实拍</a></li>
+      <li><a href="#midterm">📝 中期复盘</a></li>
+    </ul>
+  </aside>
+
+  <!-- ===== 一、葵花地 ===== -->
+  <section id="sunflower" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--gold);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">1</span>
+      葵花地 · 向阳而生的金色海洋
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>拍摄说明：</strong>盛夏时节，四义堂村的葵花正值盛放，成片的向日葵在阳光下摇曳，是河套平原最具辨识度的夏日图景。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/sunflower_1.webp" alt="葵花地1"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/sunflower_2.webp" alt="葵花地2"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/sunflower_3.webp" alt="葵花地3"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/sunflower_4.webp" alt="葵花地4"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/sunflower_5.webp" alt="葵花地5"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/sunflower_6.webp" alt="葵花地6"></div>
+    </div>
+  </section>
+
+  <hr class="section-hr">
+
+  <!-- ===== 二、红薯地 ===== -->
+  <section id="sweetpotato" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--orange);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">2</span>
+      红薯地 · 藤蔓下的丰收希望
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>拍摄说明：</strong>走进红薯种植基地，绿油油的薯藤铺满田垄。四义堂村依托特色红薯种植，走出了一条特色农业增收之路。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/sweetpotato_1.webp" alt="红薯地1"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/sweetpotato_2.webp" alt="红薯地2"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/sweetpotato_3.webp" alt="红薯地3"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/sweetpotato_4.webp" alt="红薯地4"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/sweetpotato_5.webp" alt="红薯地5"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/sweetpotato_6.webp" alt="红薯地6"></div>
+    </div>
+  </section>
+
+  <hr class="section-hr">
+
+  <!-- ===== 三、西瓜分瓜 ===== -->
+  <section id="watermelon" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--green);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">3</span>
+      西瓜地分瓜 · 丰收的喜悦
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>拍摄说明：</strong>西瓜采收季，瓜农们在地里忙碌分瓜、装筐，一颗颗圆滚滚的西瓜承载着一整季的汗水与期待。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/watermelon_1.webp" alt="分瓜1"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/watermelon_2.webp" alt="分瓜2"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/watermelon_3.webp" alt="分瓜3"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/watermelon_4.webp" alt="分瓜4"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/watermelon_5.webp" alt="分瓜5"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/watermelon_6.webp" alt="分瓜6"></div>
+    </div>
+  </section>
+
+  <hr class="section-hr">
+
+  <!-- ===== 四、西瓜装运 ===== -->
+  <section id="watermelon-load" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--primary);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">4</span>
+      西瓜装运 · 产销衔接的脉搏
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>拍摄说明：</strong>装运站前，一车车西瓜等待发运，瓜农、收购商与物流车辆交织，正是四义堂村特色农产品产销两旺的生动写照。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-6 col-md-6 photo-item"><img src="assets/images/fieldwork/watermelon_load_1.webp" alt="装运1"></div>
+      <div class="col-lg-6 col-md-6 photo-item"><img src="assets/images/fieldwork/watermelon_load_2.webp" alt="装运2"></div>
+      <div class="col-lg-6 col-md-6 photo-item"><img src="assets/images/fieldwork/watermelon_load_3.webp" alt="装运3"></div>
+      <div class="col-lg-6 col-md-6 photo-item"><img src="assets/images/fieldwork/watermelon_load_4.webp" alt="装运4"></div>
+    </div>
+  </section>
+
+  <hr class="section-hr">
+
+  <!-- ===== 五、大圣村 ===== -->
+  <section id="dasheng" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--gold);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">5</span>
+      大圣村 · 乡野院落的烟火气
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>拍摄说明：</strong>走进邻近的大圣村，记录乡村院落的日常，阡陌田埂与房前屋后的点滴，都是乡村振兴最朴素的注脚。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/dasheng_1.webp" alt="大圣村1"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/dasheng_2.webp" alt="大圣村2"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/dasheng_3.webp" alt="大圣村3"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/dasheng_4.webp" alt="大圣村4"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/dasheng_5.webp" alt="大圣村5"></div>
+      <div class="col-lg-4 col-md-6 photo-item"><img src="assets/images/fieldwork/dasheng_6.webp" alt="大圣村6"></div>
+    </div>
+  </section>
+
+  <hr class="section-hr">
+
+  <!-- ===== 六、DAY2 实拍 ===== -->
+  <section id="day2" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--orange);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">6</span>
+      DAY2 · 实践第二日影像
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>拍摄说明：</strong>实践第二天的田野记录，从清晨的田间走访到午后的入户交流，定格团队在四义堂村最充实的一天。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-3 col-md-4 photo-item"><img src="assets/images/fieldwork/day2_1.webp" alt="DAY2-1"></div>
+      <div class="col-lg-3 col-md-4 photo-item"><img src="assets/images/fieldwork/day2_2.webp" alt="DAY2-2"></div>
+      <div class="col-lg-3 col-md-4 photo-item"><img src="assets/images/fieldwork/day2_3.webp" alt="DAY2-3"></div>
+      <div class="col-lg-3 col-md-4 photo-item"><img src="assets/images/fieldwork/day2_4.webp" alt="DAY2-4"></div>
+      <div class="col-lg-3 col-md-4 photo-item"><img src="assets/images/fieldwork/day2_5.webp" alt="DAY2-5"></div>
+      <div class="col-lg-3 col-md-4 photo-item"><img src="assets/images/fieldwork/day2_6.webp" alt="DAY2-6"></div>
+      <div class="col-lg-3 col-md-4 photo-item"><img src="assets/images/fieldwork/day2_7.webp" alt="DAY2-7"></div>
+      <div class="col-lg-3 col-md-4 photo-item"><img src="assets/images/fieldwork/day2_8.webp" alt="DAY2-8"></div>
+    </div>
+  </section>
+
+  <hr class="section-hr">
+
+  <!-- ===== 七、中期复盘 ===== -->
+  <section id="midterm" class="content-section">
+    <h4 style="font-family:var(--font-heading);font-weight:700;">
+      <span style="display:inline-block;background:var(--primary);color:#fff;width:32px;height:32px;text-align:center;line-height:32px;border-radius:50%;font-size:0.9rem;margin-right:10px;">7</span>
+      中期讨论 · 从记录回到问题
+    </h4>
+    <div class="desc-box">
+      <p class="mb-0"><strong>记录说明：</strong>实践推进到中段，队员围绕访谈笔记、田间观察和后续分工进行集中复盘，把已确认信息与仍需追问的问题分别整理。</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-6 photo-item"><img src="assets/images/update/meeting-briefing.webp" alt="队员在德岭山镇会议室进行中期汇报" loading="lazy" decoding="async"></div>
+      <div class="col-lg-6 photo-item"><img src="assets/images/update/meeting-discussion.webp" alt="实践队成员听取中期汇报并讨论后续安排" loading="lazy" decoding="async"></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- 页脚 -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="footer-brand">
+          <img src="assets/images/logo.webp" alt="Logo" style="height:32px;width:auto;margin-right:8px;vertical-align:middle;">
+          鹿耘河套实践团
+        </div>
+        <p class="footer-desc">北京科技大学鹿贝柯社会实践团 · 赴内蒙古巴彦淖尔乡村振兴主题实践。</p>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 style="color:#fff;font-weight:600;margin-bottom:1rem;">快速导航</h6>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 首页</a></li>
+          <li><a href="fieldwork.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 田野足迹</a></li>
+          <li><a href="interview.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 访谈记录</a></li>
+          <li><a href="survey.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 实地调研</a></li>
+          <li><a href="visit.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 场馆参观</a></li>
+          <li><a href="lake.html"><i class="fas fa-chevron-right me-1" style="font-size:0.6rem;"></i> 乌梁素海</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h6 style="color:#fff;font-weight:600;margin-bottom:1rem;">联系我们</h6>
+        <ul class="footer-links">
+          <li><a href="#"><i class="fab fa-weixin me-2"></i>微信公众号：鹿贝柯</a></li>
+          <li><a href="#"><i class="fab fa-tiktok me-2"></i>抖音：@鹿耘河套实践团</a></li>
+          <li><a href="#"><i class="fab fa-bilibili me-2"></i>B站：@鹿耘河套实践团</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="mb-1">© 2026 北京科技大学鹿贝柯社会实践团 · 鹿耘河套小分队</p>
+      <p class="mb-0">实践时间：2026年7月 · 指导单位：北京科技大学</p>
+    </div>
+  </div>
+</footer>
+
+<!-- 回到顶部 -->
+<button id="backToTop" class="back-to-top" aria-label="回到顶部"><i class="fas fa-arrow-up"></i></button>
+
+<!-- 图片灯箱 -->
+<div id="lightboxOverlay" class="lightbox-overlay">
+  <button id="lightboxClose" class="lightbox-close">&times;</button>
+  <button id="lightboxPrev" class="lightbox-nav lightbox-prev">&#10094;</button>
+  <button id="lightboxNext" class="lightbox-nav lightbox-next">&#10095;</button>
+  <img id="lightboxImg" src="" alt="放大查看">
+  <div id="lightboxCounter" class="lightbox-counter"></div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
